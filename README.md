@@ -60,6 +60,7 @@ Bot: [Displays complete faculty table with names, designations, and phone number
 User: "Generate CSE timetable"
 Bot: [Generates a fresh weekly timetable with subjects, faculty, and classrooms]
 ```
+![Uploading Screenshot 2025-10-06 at 3.35.52 PM.png…]()
 
 ## Technical Features
 
